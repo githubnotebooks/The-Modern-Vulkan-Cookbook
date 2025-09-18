@@ -1,6 +1,7 @@
 #include "Buffer.hpp"
 
 #include <algorithm>
+#include <cstring>
 #include <iostream>
 
 #include "Context.hpp"
